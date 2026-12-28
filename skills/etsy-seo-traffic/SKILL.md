@@ -11,11 +11,13 @@ description: >-
 # Etsy-SEO & Traffic für „Gigi and the Studio“
 
 > Begleitdatei: `30-tage-plan.md` – Tag-für-Tag-Plan von < 300 auf 3.000 Besuche.
+> Analyse mit echten Zahlen: `analyse-2026-12-28.md` (Pinterest bringt aktuell ≈ 2 Etsy-Besuche/Woche).
 
 ## Ausgangslage (Stand 18.12.2026)
 - Shop: **Gigi and the Studio** (Etsy), gehört zu Gigi & the Beauties, Dresden.
 - Besuche aktuell: **unter 300 / 30 Tage**. Ziel: **3.000 / 30 Tage ≈ 100 pro Tag**.
-- Offen (bitte ergänzen): Produkte, Anzahl Listings, Preise, Versandkosten,
+- Produkte (aus Pins): personalisierte Tassen & Shirts – Patentante, JGA/Braut, Haustier, beste Freundin, Einschulung, Verlobung, Katzen-Motive.
+- Offen (bitte ergänzen): Anzahl Listings, Preise, Versandkosten,
   Bewertungen, Etsy-Ads an/aus. → Abschnitt „Produkt-Steckbrief“ unten.
 
 ## So rankt Etsy (worauf wir optimieren)
