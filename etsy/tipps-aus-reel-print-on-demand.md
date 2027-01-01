@@ -3,6 +3,8 @@
 Stand: 30.12.2026. Quelle: hochgeladenes Reel (83 Sek., Bild und Ton ausgewertet).
 Shop-Bezug: Canva-Entwürfe (Titelbilder, Pinterest-Pins). Der Live-Shop war nicht abrufbar (Etsy blockt automatische Zugriffe); Verkaufszahlen, Titel und Tags sind deshalb nicht geprüft.
 
+> **Aktualisiert am 1.1.2027:** Maßgeblich ist jetzt `plan-5000-euro-q1-2027.md`. Die Pinterest-Empfehlung in Tipp 7 ist überholt (264 Pins brachten 11 Klicks), und Etsys neue Bildregeln kommen dazu.
+
 ## Was das Reel zeigt
 
 Beispielshop „Dackelworld“ (eigener Online-Shop, **nicht Etsy**), 5 Schritte:
